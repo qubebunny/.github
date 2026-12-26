@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/78cf9644-3168-4606-97e6-c1476cf289dc" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/0e58fd8a-b1e7-4c59-9642-92556f1593bc" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/cea88444-289d-4cc2-ac25-0b47d5519f55" />
     <img alt="QubeBunny" src="https://raw.githubusercontent.com/qubebunny/.github/main/qubebunny-horizontal-light.svg" width="380" />
   </picture>
 
