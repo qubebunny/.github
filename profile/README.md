@@ -1,9 +1,10 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/qubebunny-horizontal-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/qubebunny-horizontal-light.svg" />
-    <img alt="QubeBunny" src="./assets/qubebunny-horizontal-dark.svg" width="380" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qubebunny/.github/main/profile/assets/qubebunny-horizontal-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/qubebunny/.github/main/profile/assets/qubebunny-horizontal-light.svg" />
+    <img alt="QubeBunny" src="https://raw.githubusercontent.com/qubebunny/.github/main/profile/assets/qubebunny-horizontal-light.svg" width="380" />
   </picture>
+
 
   <p><strong>Zero-trust security auditing, token benchmarks, and verified registry infrastructure for AI agent skills and MCP servers.</strong></p>
 
