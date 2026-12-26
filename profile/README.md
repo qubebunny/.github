@@ -9,7 +9,7 @@
   <p><strong>Zero-trust security auditing, token benchmarks, and verified registry infrastructure for AI agent skills and MCP servers.</strong></p>
 
   <p>
-    <a href="https://qubebunny.dev">Website</a> ·
+    <a href="https://github.com/qubebunny/qubebunny.github.io.git">Website</a> ·
     <a href="https://github.com/orgs/qubebunny/discussions">Discussions</a> ·
     <a href="mailto:hello@qubebunny.dev">Security Contact</a>
   </p>
