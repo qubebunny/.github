@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qubebunny/.github/main/profile/assets/qubebunny-horizontal-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/qubebunny/.github/main/profile/assets/qubebunny-horizontal-light.svg" />
-    <img alt="QubeBunny" src="https://raw.githubusercontent.com/qubebunny/.github/main/profile/assets/qubebunny-horizontal-light.svg" width="380" />
+    <img alt="QubeBunny" src="https://raw.githubusercontent.com/qubebunny/.github/main/qubebunny-horizontal-light.svg" width="380" />
   </picture>
 
 
